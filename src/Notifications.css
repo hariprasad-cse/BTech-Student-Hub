@@ -1,0 +1,245 @@
+* {
+    box-sizing: border-box;
+}
+
+.notification-page {
+    min-height: 100vh;
+    padding: 30px 20px;
+    background: #f4f7fc;
+    color: #1e293b;
+    font-family: Arial, sans-serif;
+}
+
+.notification-header,
+.notification-container {
+    max-width: 1050px;
+    margin: auto;
+}
+
+.notification-header {
+    margin-bottom: 28px;
+}
+
+.notification-header>button {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #e2e8f0;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.notification-header h1 {
+    color: #1d4ed8;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.notification-header p {
+    color: #64748b;
+}
+
+.notification-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.notification-stats>div {
+    background: white;
+    padding: 22px;
+    border-radius: 13px;
+    text-align: center;
+}
+
+.notification-stats h2 {
+    color: #2563eb;
+    font-size: 30px;
+}
+
+.notification-stats p {
+    color: #64748b;
+    margin-top: 6px;
+}
+
+.notification-form-card,
+.notification-list-section {
+    padding: 26px;
+    background: white;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.notification-form-card h2,
+.notification-list-section h2 {
+    color: #0f172a;
+    margin-bottom: 9px;
+}
+
+.notification-form-card>p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.notification-form-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    margin-top: 22px;
+}
+
+.notification-form-card label {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.notification-form-card input,
+.notification-form-card select,
+.notification-form-card textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font: inherit;
+    background: white;
+}
+
+.notification-form-card textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.notification-form-card form>button {
+    padding: 13px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.notification-form-card form>button:disabled {
+    opacity: 0.6;
+}
+
+.notification-empty {
+    padding: 40px 15px;
+    text-align: center;
+    background: #f8fafc;
+    border-radius: 12px;
+}
+
+.notification-empty span {
+    font-size: 38px;
+}
+
+.notification-empty h3 {
+    margin: 12px 0 7px;
+}
+
+.notification-empty p {
+    color: #64748b;
+}
+
+.notification-list {
+    display: grid;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.notification-item {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 12px;
+}
+
+.notification-item.read {
+    background: #f8fafc;
+    border-color: #e2e8f0;
+}
+
+.notification-symbol {
+    font-size: 25px;
+}
+
+.notification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-title-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 9px;
+}
+
+.notification-title-row h3 {
+    color: #0f172a;
+    overflow-wrap: anywhere;
+}
+
+.notification-title-row span {
+    padding: 5px 10px;
+    border-radius: 20px;
+    background: #dbeafe;
+    color: #1d4ed8;
+    font-size: 12px;
+}
+
+.notification-content>p {
+    color: #475569;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.notification-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.notification-actions button {
+    padding: 9px 13px;
+    border: none;
+    border-radius: 7px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.notification-actions .notification-delete {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+@media (max-width: 650px) {
+    .notification-page {
+        padding: 20px 12px;
+    }
+
+    .notification-form-card,
+    .notification-list-section {
+        padding: 17px;
+    }
+
+    .notification-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .notification-item {
+        padding: 14px;
+    }
+
+    .notification-header h1 {
+        font-size: 25px;
+    }
+}

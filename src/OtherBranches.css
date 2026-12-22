@@ -1,0 +1,581 @@
+/* =====================================
+   BTECH STUDENT HUB - OTHER BRANCHES
+===================================== */
+
+.other-branches-page {
+    min-height: 100vh;
+    padding: 28px;
+    background: #f4f7fc;
+    color: #172033;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* HERO SECTION */
+
+.branches-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 65px 45px;
+    margin-bottom: 38px;
+    border-radius: 22px;
+    background: linear-gradient(120deg, #123c85, #2563eb, #4f8df7);
+    color: #ffffff;
+}
+
+.branches-hero::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    right: -65px;
+    top: -90px;
+    border: 35px solid rgba(255, 255, 255, 0.10);
+    border-radius: 50%;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+}
+
+.hero-tag {
+    display: inline-block;
+    padding: 7px 13px;
+    margin-bottom: 15px;
+    border-radius: 30px;
+    background: rgba(255, 255, 255, 0.17);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.branches-hero h1 {
+    margin: 0 0 15px;
+    font-size: 38px;
+    font-weight: 750;
+    line-height: 1.2;
+}
+
+.branches-hero p {
+    max-width: 600px;
+    margin: 0;
+    color: #e8f0ff;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin: 0 0 10px;
+    color: #172033;
+    font-size: 27px;
+}
+
+.section-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* SEARCH */
+
+.branch-search {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.branch-search input {
+    width: 100%;
+    max-width: 470px;
+    padding: 14px 18px;
+    border: 1px solid #dbe3ef;
+    border-radius: 12px;
+    outline: none;
+    background: #ffffff;
+    color: #172033;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+.branch-search input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* BRANCH CARDS */
+
+.branches-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.branch-card {
+    position: relative;
+    padding: 28px;
+    border: 1px solid #e5eaf2;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(25, 50, 90, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.branch-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(25, 50, 90, 0.11);
+}
+
+.branch-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin-bottom: 18px;
+    border-radius: 15px;
+    background: #eaf2ff;
+    font-size: 29px;
+}
+
+.branch-card h3 {
+    margin: 0 0 7px;
+    color: #2563eb;
+    font-size: 23px;
+    font-weight: 750;
+}
+
+.branch-card h4 {
+    margin: 0 0 12px;
+    color: #1e293b;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.branch-card p {
+    min-height: 45px;
+    margin: 0 0 22px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* BRANCH COLORS */
+
+.branch-card.orange .branch-icon {
+    background: #fff3e8;
+}
+
+.branch-card.orange h3 {
+    color: #ea790d;
+}
+
+.branch-card.purple .branch-icon {
+    background: #f2edff;
+}
+
+.branch-card.purple h3 {
+    color: #7950cf;
+}
+
+.branch-card.green .branch-icon {
+    background: #e9f8ef;
+}
+
+.branch-card.green h3 {
+    color: #16834b;
+}
+
+.branch-card.blue .branch-icon {
+    background: #eaf2ff;
+}
+
+/* BUTTONS */
+
+.branch-btn {
+    width: 100%;
+    padding: 12px 17px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.branch-btn:hover {
+    background: #1749b5;
+    transform: translateY(-1px);
+}
+
+/* BRANCH DETAILS */
+
+.branch-details {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.back-btn {
+    padding: 11px 17px;
+    margin-bottom: 25px;
+    border: 1px solid #dbe3ef;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.back-btn:hover {
+    border-color: #2563eb;
+    background: #eff6ff;
+}
+
+.selected-branch-header {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 1px solid #e2eaf6;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(25, 50, 90, 0.04);
+}
+
+.selected-branch-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 76px;
+    height: 76px;
+    border-radius: 18px;
+    background: #eaf2ff;
+    font-size: 38px;
+}
+
+.selected-branch-header .hero-tag {
+    background: #eaf2ff;
+    color: #2563eb;
+}
+
+.selected-branch-header h2 {
+    margin: 0 0 8px;
+    color: #172033;
+    font-size: 25px;
+}
+
+.selected-branch-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* SEMESTER SECTION */
+
+.semester-section {
+    padding: 25px;
+    margin-bottom: 30px;
+    border: 1px solid #e2eaf6;
+    border-radius: 17px;
+    background: #ffffff;
+}
+
+.semester-section h3 {
+    margin: 0 0 20px;
+    color: #172033;
+    font-size: 18px;
+}
+
+.semester-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.semester-btn {
+    padding: 13px 10px;
+    border: 1px solid #dce5f1;
+    border-radius: 10px;
+    background: #f8faff;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.semester-btn:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.semester-btn.active {
+    border-color: #2563eb;
+    background: #2563eb;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+}
+
+/* SUBJECT SECTION */
+
+.subjects-section {
+    margin-bottom: 30px;
+}
+
+.subjects-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.subjects-heading h2 {
+    margin: 0 0 7px;
+    color: #172033;
+    font-size: 22px;
+}
+
+.subjects-heading p {
+    margin: 0;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.regulation-label {
+    padding: 8px 13px;
+    border: 1px solid #bfdbfe;
+    border-radius: 30px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* SUBJECT CARDS */
+
+.subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.subject-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #e3eaf3;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 3px 12px rgba(25, 50, 90, 0.035);
+    transition: 0.2s ease;
+}
+
+.subject-card:hover {
+    border-color: #b9d0ff;
+    box-shadow: 0 7px 20px rgba(25, 50, 90, 0.08);
+}
+
+.subject-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: #eaf2ff;
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: 750;
+}
+
+.subject-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.subject-content h3 {
+    margin: 4px 0 15px;
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 650;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* RESOURCE LINKS */
+
+.resource-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.resource-links a {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 10px;
+    border: 1px solid #e2eaf6;
+    border-radius: 8px;
+    background: #f8faff;
+    color: #315a9e;
+    font-size: 11px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.resource-links a:hover {
+    border-color: #2563eb;
+    background: #eff6ff;
+    color: #1749b5;
+}
+
+/* NOTICE */
+
+.resource-notice {
+    padding: 22px 25px;
+    border: 1px solid #bfdbfe;
+    border-left: 4px solid #2563eb;
+    border-radius: 12px;
+    background: #eff6ff;
+}
+
+.resource-notice h3 {
+    margin: 0 0 8px;
+    color: #1e40af;
+    font-size: 15px;
+}
+
+.resource-notice p {
+    margin: 0;
+    color: #475569;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* EMPTY STATE */
+
+.empty-state {
+    padding: 35px 20px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 14px;
+    background: #ffffff;
+    color: #64748b;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .branches-grid,
+    .subjects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .other-branches-page {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .other-branches-page {
+        padding: 14px;
+    }
+
+    .branches-hero {
+        padding: 38px 23px;
+        border-radius: 16px;
+    }
+
+    .branches-hero h1 {
+        font-size: 27px;
+    }
+
+    .branches-hero p {
+        font-size: 13px;
+    }
+
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+    .branches-grid,
+    .subjects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .branch-card {
+        padding: 23px;
+    }
+
+    .selected-branch-header {
+        align-items: flex-start;
+        padding: 20px;
+        gap: 14px;
+    }
+
+    .selected-branch-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 27px;
+    }
+
+    .selected-branch-header h2 {
+        font-size: 18px;
+    }
+
+    .semester-section {
+        padding: 18px;
+    }
+
+    .semester-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .subjects-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .subjects-heading h2 {
+        font-size: 19px;
+    }
+
+    .subject-card {
+        padding: 16px;
+    }
+
+    .resource-links {
+        gap: 7px;
+    }
+
+    .resource-links a {
+        font-size: 10px;
+    }
+
+    .resource-notice {
+        padding: 18px;
+    }
+}

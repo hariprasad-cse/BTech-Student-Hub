@@ -1,0 +1,534 @@
+/* ==========================================
+   BTECH STUDENT HUB
+   JNTUA CSE - PROFESSIONAL DESIGN
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+.jntua-page {
+    min-height: 100vh;
+    background: #f3f6fc;
+    color: #172554;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.jntua-page .navbar {
+    min-height: 76px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border-bottom: 1px solid #e5eaf2;
+    box-shadow: 0 3px 14px rgba(15, 35, 75, .04);
+}
+
+.jntua-page .navbar h2 {
+    margin: 0;
+    color: #173b79;
+    font-size: 21px;
+    font-weight: 750;
+    letter-spacing: -.4px;
+}
+
+.jntua-page .navbar button {
+    padding: 11px 21px;
+    border: 1px solid #d8e4f7;
+    border-radius: 9px;
+    background: #eff5ff;
+    color: #2457a7;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.jntua-page .navbar button:hover {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+/* MAIN CONTENT */
+
+.jntua-content {
+    width: 100%;
+    max-width: 1300px;
+    padding: 38px 30px 60px;
+    margin: 0 auto;
+}
+
+/* PAGE INTRO */
+
+.jntua-content>h1 {
+    margin: 0 0 10px;
+    color: #142c56;
+    font-size: 35px;
+    font-weight: 800;
+    letter-spacing: -.7px;
+}
+
+.jntua-content>p:first-of-type {
+    margin: 0 0 30px;
+    color: #718096;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* SEMESTER NAVIGATION */
+
+.semester-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    padding: 22px;
+    margin-bottom: 24px;
+    border: 1px solid #e2eaf5;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(25, 50, 90, .04);
+}
+
+.semester-buttons button {
+    min-height: 48px;
+    padding: 12px 13px;
+    border: 1px solid #dce5f1;
+    border-radius: 9px;
+    background: #f8faff;
+    color: #52647e;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.semester-buttons button:hover {
+    border-color: #8bb4fa;
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+.semester-buttons button.active-semester {
+    border-color: #2563eb;
+    background: linear-gradient(120deg, #1d4ed8, #3478ed);
+    color: #ffffff;
+    box-shadow: 0 5px 13px rgba(37, 99, 235, .2);
+}
+
+/* SUBJECT SEARCH */
+
+.subject-search {
+    display: block;
+    width: 100%;
+    min-height: 49px;
+    padding: 13px 17px;
+    margin-bottom: 30px;
+    border: 1px solid #dce5f1;
+    border-radius: 11px;
+    outline: none;
+    background: #ffffff;
+    color: #172554;
+    font-family: inherit;
+    font-size: 14px;
+    box-shadow: 0 3px 12px rgba(25, 50, 90, .025);
+    transition: .2s ease;
+}
+
+.subject-search::placeholder {
+    color: #9aa8bd;
+}
+
+.subject-search:focus {
+    border-color: #3478ed;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, .10);
+}
+
+/* SELECTED SEMESTER HEADING */
+
+.jntua-content>h2 {
+    margin: 0 0 22px;
+    color: #193b76;
+    font-size: 23px;
+    font-weight: 750;
+}
+
+/* SUBJECT GRID */
+
+.subject-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 19px;
+    margin-bottom: 30px;
+}
+
+/* SUBJECT CARD */
+
+.subject-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 24px;
+    border: 1px solid #e2eaf4;
+    border-radius: 15px;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(25, 50, 90, .035);
+    transition: transform .23s ease, box-shadow .23s ease, border-color .23s ease;
+}
+
+.subject-card:hover {
+    transform: translateY(-4px);
+    border-color: #bfd4fa;
+    box-shadow: 0 12px 25px rgba(25, 50, 90, .08);
+}
+
+.subject-card h3 {
+    width: 100%;
+    margin: 0 0 13px;
+    color: #1d3762;
+    font-size: 16px;
+    font-weight: 750;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.subject-card>p {
+    margin: 0 0 17px;
+    padding: 7px 11px;
+    border-radius: 7px;
+    background: #f1f5fb;
+    color: #64748b;
+    font-size: 11px;
+}
+
+.subject-card>p strong {
+    color: #315a9e;
+}
+
+/* ELECTIVE OPTIONS */
+
+.elective-options,
+.subject-card>div:not(.subject-links) {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 17px;
+    border: 1px solid #dce8fa;
+    border-radius: 10px;
+    background: #f7faff;
+    color: #425a7e;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.elective-options strong,
+.subject-card>div:not(.subject-links) strong {
+    display: block;
+    margin-bottom: 8px;
+    color: #24549c;
+    font-size: 12px;
+}
+
+.elective-options ul,
+.subject-card>div:not(.subject-links) ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+.elective-options li,
+.subject-card>div:not(.subject-links) li {
+    padding: 3px 0;
+    color: #5b6f8d;
+}
+
+/* SUBJECT RESOURCE BUTTONS */
+
+.subject-links {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+    margin-top: auto;
+}
+
+.subject-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 39px;
+    padding: 9px 7px;
+    border: 1px solid #dce7f8;
+    border-radius: 8px;
+    background: #f2f6ff;
+    color: #28569d;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.subject-links a:hover {
+    border-color: #2563eb;
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* NO SUBJECTS FOUND */
+
+.subject-grid>p {
+    grid-column: 1 / -1;
+    padding: 35px 20px;
+    border: 1px dashed #cbd5e1;
+    border-radius: 13px;
+    background: #ffffff;
+    color: #64748b;
+    text-align: center;
+}
+
+/* SEPARATOR */
+
+.jntua-content>hr {
+    height: 1px;
+    border: none;
+    background: #dce5f1;
+}
+
+/* OFFICIAL SYLLABUS */
+
+.official-section {
+    padding: 29px;
+    margin-top: 30px;
+    border: 1px solid #e1e9f4;
+    border-radius: 17px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(25, 50, 90, .04);
+}
+
+.official-section h2 {
+    margin: 0 0 10px;
+    color: #193b76;
+    font-size: 23px;
+    font-weight: 750;
+}
+
+.official-section>p {
+    margin: 0 0 23px;
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* PDF GRID */
+
+.pdf-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+/* PDF CARD */
+
+.pdf-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    padding: 20px;
+    border: 1px solid #e1e9f4;
+    border-radius: 13px;
+    background: #f9fbff;
+    text-decoration: none;
+    transition: .23s ease;
+}
+
+.pdf-card:hover {
+    transform: translateY(-3px);
+    border-color: #a9c7fa;
+    background: #f2f7ff;
+    box-shadow: 0 8px 18px rgba(25, 50, 90, .07);
+}
+
+.pdf-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 47px;
+    height: 47px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    background: #eaf2ff;
+    font-size: 25px;
+}
+
+.pdf-info {
+    width: 100%;
+    flex: 1;
+}
+
+.pdf-info h3 {
+    margin: 0 0 7px;
+    color: #203c69;
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.pdf-info p {
+    margin: 0 0 17px;
+    color: #7b8ba2;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.pdf-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 35px;
+    padding: 8px 12px;
+    border: 1px solid #cbdcf9;
+    border-radius: 7px;
+    background: #eaf2ff;
+    color: #2459a8;
+    font-size: 11px;
+    font-weight: 750;
+    transition: .2s ease;
+}
+
+.pdf-card:hover .pdf-action {
+    border-color: #2563eb;
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* BOTTOM NOTE */
+
+.jntua-content>p:last-child {
+    padding: 17px 20px;
+    margin-top: 25px !important;
+    border-left: 4px solid #3478ed;
+    border-radius: 9px;
+    background: #eaf2ff;
+    color: #526b91 !important;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+    .jntua-content {
+        padding: 30px 22px 45px;
+    }
+
+    .semester-buttons {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .pdf-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .jntua-page .navbar {
+        min-height: 65px;
+        padding: 0 15px;
+    }
+
+    .jntua-page .navbar h2 {
+        font-size: 16px;
+    }
+
+    .jntua-page .navbar button {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .jntua-content {
+        padding: 25px 15px 40px;
+    }
+
+    .jntua-content>h1 {
+        font-size: 27px;
+    }
+
+    .jntua-content>p:first-of-type {
+        font-size: 13px;
+    }
+
+    .semester-buttons {
+        gap: 9px;
+        padding: 14px;
+    }
+
+    .semester-buttons button {
+        min-height: 44px;
+        padding: 9px 5px;
+        font-size: 10px;
+    }
+
+    .subject-search {
+        font-size: 12px;
+    }
+
+    .jntua-content>h2 {
+        font-size: 20px;
+    }
+
+    .subject-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .subject-card {
+        padding: 19px;
+    }
+
+    .subject-card h3 {
+        font-size: 15px;
+    }
+
+    .subject-links {
+        grid-template-columns: 1fr;
+    }
+
+    .subject-links a {
+        min-height: 40px;
+        font-size: 12px;
+    }
+
+    .official-section {
+        padding: 20px;
+    }
+
+    .official-section h2 {
+        font-size: 19px;
+    }
+
+    .pdf-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pdf-card {
+        padding: 17px;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .jntua-page *,
+    .jntua-page *::before,
+    .jntua-page *::after {
+        transition: none !important;
+        transform: none !important;
+    }
+}

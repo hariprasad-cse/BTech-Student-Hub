@@ -1,0 +1,467 @@
+/* =========================================
+   BTECH STUDENT HUB
+   STUDY MATERIALS - PREMIUM UI
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+.study-page {
+    min-height: 100vh;
+    background: #f3f6fc;
+    color: #172554;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* NAVBAR */
+
+.study-page .navbar {
+    min-height: 76px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #ffffff;
+    border-bottom: 1px solid #e5eaf2;
+    box-shadow: 0 3px 14px rgba(15, 35, 75, .04);
+}
+
+.study-page .navbar h2 {
+    margin: 0;
+    color: #173b79;
+    font-size: 21px;
+    font-weight: 750;
+    letter-spacing: -.4px;
+}
+
+.study-page .navbar button {
+    padding: 11px 21px;
+    border: 1px solid #d8e4f7;
+    border-radius: 9px;
+    background: #eff5ff;
+    color: #2457a7;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.study-page .navbar button:hover {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #2563eb;
+}
+
+/* MAIN CONTAINER */
+
+.study-container {
+    width: 100%;
+    max-width: 1250px;
+    padding: 38px 30px 60px;
+    margin: 0 auto;
+}
+
+/* PAGE INTRO */
+
+.study-container>h1 {
+    margin: 0 0 10px;
+    color: #142c56;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -.8px;
+}
+
+.study-subtitle {
+    margin: 0 0 32px;
+    color: #718096;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* FILTER PANEL */
+
+.study-filters {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    padding: 25px;
+    margin-bottom: 22px;
+    border: 1px solid #e3eaf4;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(25, 50, 90, .045);
+}
+
+.filter-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.filter-box label,
+.subject-search label {
+    color: #334767;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.filter-box select {
+    width: 100%;
+    min-height: 45px;
+    padding: 0 13px;
+    border: 1px solid #dce5f1;
+    border-radius: 9px;
+    outline: none;
+    background: #f9fbff;
+    color: #263b5e;
+    font-size: 13px;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.filter-box select:focus {
+    border-color: #3478ed;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .10);
+}
+
+/* SUBJECT SEARCH */
+
+.subject-search {
+    padding: 24px 25px;
+    margin-bottom: 22px;
+    border: 1px solid #e3eaf4;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 5px 20px rgba(25, 50, 90, .035);
+}
+
+.subject-search input {
+    display: block;
+    width: 100%;
+    min-height: 47px;
+    padding: 12px 15px;
+    margin-top: 11px;
+    border: 1px solid #dce5f1;
+    border-radius: 9px;
+    outline: none;
+    background: #f9fbff;
+    color: #172554;
+    font-family: inherit;
+    font-size: 14px;
+    transition: .2s ease;
+}
+
+.subject-search input::placeholder {
+    color: #9aa8bd;
+}
+
+.subject-search input:focus {
+    border-color: #3478ed;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .10);
+}
+
+.subject-search p {
+    margin: 10px 0 0;
+    color: #8290a5;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+/* SELECTED INFO */
+
+.selected-info {
+    position: relative;
+    overflow: hidden;
+    padding: 25px 28px;
+    margin-bottom: 36px;
+    border: 1px solid #cbdcfb;
+    border-radius: 15px;
+    background: linear-gradient(110deg, #eaf2ff, #f5f8ff);
+}
+
+.selected-info::after {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    right: -40px;
+    top: -55px;
+    border: 17px solid rgba(37, 99, 235, .07);
+    border-radius: 50%;
+}
+
+.selected-info h2 {
+    position: relative;
+    z-index: 1;
+    margin: 0 0 8px;
+    color: #194a9b;
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.selected-info p {
+    position: relative;
+    z-index: 1;
+    margin: 5px 0 0;
+    color: #536b91;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* RESOURCE HEADING */
+
+.study-section-title {
+    margin: 0 0 22px;
+    color: #172d52;
+    font-size: 22px;
+    font-weight: 750;
+    letter-spacing: -.3px;
+}
+
+/* RESOURCE GRID */
+
+.study-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 21px;
+    margin-bottom: 38px;
+}
+
+/* RESOURCE CARD */
+
+.study-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 255px;
+    padding: 25px;
+    border: 1px solid #e4eaf3;
+    border-radius: 16px;
+    background: #ffffff;
+    box-shadow: 0 5px 17px rgba(25, 50, 90, .04);
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+
+.study-card:hover {
+    transform: translateY(-5px);
+    border-color: #c5d8ff;
+    box-shadow: 0 13px 27px rgba(25, 50, 90, .09);
+}
+
+.study-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    margin-bottom: 19px;
+    border-radius: 14px;
+    background: #eaf2ff;
+    font-size: 27px;
+}
+
+.study-card:nth-child(2) .study-icon {
+    background: #f1edff;
+}
+
+.study-card:nth-child(3) .study-icon {
+    background: #fff1ed;
+}
+
+.study-card:nth-child(4) .study-icon {
+    background: #fff7e7;
+}
+
+.study-card:nth-child(5) .study-icon {
+    background: #e9f8ef;
+}
+
+.study-card:nth-child(6) .study-icon {
+    background: #e9f7ff;
+}
+
+.study-card h3 {
+    margin: 0 0 10px;
+    color: #1c3154;
+    font-size: 17px;
+    font-weight: 750;
+    line-height: 1.4;
+}
+
+.study-card p {
+    flex: 1;
+    margin: 0 0 20px;
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* RESOURCE BUTTON */
+
+.study-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 41px;
+    padding: 10px 13px;
+    border: 1px solid #d5e3ff;
+    border-radius: 9px;
+    background: #eff5ff;
+    color: #2459b0;
+    font-size: 12px;
+    font-weight: 750;
+    text-align: center;
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.study-link:hover {
+    border-color: #2563eb;
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* OFFICIAL JNTUA SECTION */
+
+.jntua-official {
+    position: relative;
+    overflow: hidden;
+    padding: 30px;
+    border: 1px solid #dce6f5;
+    border-radius: 17px;
+    background: #ffffff;
+    box-shadow: 0 5px 18px rgba(25, 50, 90, .04);
+}
+
+.jntua-official h2 {
+    margin: 0 0 12px;
+    color: #183b78;
+    font-size: 21px;
+    font-weight: 750;
+}
+
+.jntua-official p {
+    max-width: 650px;
+    margin: 0 0 22px;
+    color: #718096;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.jntua-official a {
+    display: inline-flex;
+    align-items: center;
+    padding: 11px 16px;
+    margin: 5px 9px 5px 0;
+    border: 1px solid #d8e5fa;
+    border-radius: 9px;
+    background: #f1f6ff;
+    color: #2459a8;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.jntua-official a:hover {
+    border-color: #2563eb;
+    background: #2563eb;
+    color: #ffffff;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 950px) {
+    .study-container {
+        padding: 30px 22px 45px;
+    }
+
+    .study-filters {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .study-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 600px) {
+    .study-page .navbar {
+        min-height: 65px;
+        padding: 0 16px;
+    }
+
+    .study-page .navbar h2 {
+        font-size: 16px;
+    }
+
+    .study-page .navbar button {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .study-container {
+        padding: 25px 15px 40px;
+    }
+
+    .study-container>h1 {
+        font-size: 27px;
+    }
+
+    .study-subtitle {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .study-filters {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 19px;
+    }
+
+    .subject-search {
+        padding: 19px;
+    }
+
+    .selected-info {
+        padding: 21px;
+    }
+
+    .selected-info h2 {
+        font-size: 18px;
+    }
+
+    .study-section-title {
+        font-size: 19px;
+    }
+
+    .study-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .study-card {
+        min-height: 225px;
+        padding: 22px;
+    }
+
+    .jntua-official {
+        padding: 22px;
+    }
+
+    .jntua-official h2 {
+        font-size: 18px;
+    }
+
+    .jntua-official a {
+        width: 100%;
+        justify-content: center;
+        margin: 5px 0;
+    }
+}
